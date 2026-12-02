@@ -170,18 +170,13 @@ Développeuse **Full Stack**, **AI Engineer** et **Data Analyst** basée à Casa
 
 ## 📊 GitHub Stats
 
-<p align="center">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=kawtarpixel26&show_icons=true&hide_border=true&count_private=true&rank_icon=github&bg_color=FFFFFF&title_color=7B2CBF&icon_color=9D4EDD&text_color=3C096C&ring_color=9D4EDD" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kawtarpixel26&hide_border=true&layout=compact&bg_color=FFFFFF&title_color=7B2CBF&text_color=3C096C" />
-</p>
+
 
 <p align="center">
 <img src="https://streak-stats.demolab.com?user=kawtarpixel26&hide_border=true&background=FFFFFF&ring=9D4EDD&fire=7B2CBF&currStreakNum=5A189A&sideNums=5A189A&currStreakLabel=7B2CBF&sideLabels=7B2CBF&dates=9D4EDD&stroke=E0AAFF" />
 </p>
 
-<p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=kawtarpixel26&hide_border=true&area=true&bg_color=FFFFFF&color=5A189A&line=9D4EDD&point=7B2CBF&area_color=E0AAFF" width="95%" />
-</p>
+
 
 <br>
 
