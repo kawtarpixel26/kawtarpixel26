@@ -103,8 +103,6 @@ Développeuse **Full Stack**, **AI Engineer** et **Data Analyst** basée à Casa
 ![Dashboards & KPI](https://img.shields.io/badge/Dashboards_%26_KPI-7B2CBF?style=flat-square)
 
 </td>
-</tr>
-<tr>
 <td valign="top" align="center" width="33%">
 
 **☁️ DevOps & Cloud**
@@ -119,7 +117,9 @@ Développeuse **Full Stack**, **AI Engineer** et **Data Analyst** basée à Casa
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square)
 
 </td>
-<td valign="top" align="center" width="33%">
+</tr>
+<tr>
+<td valign="top" align="center" width="100%" colspan="3">
 
 **🧰 Outils & Systèmes**
 
