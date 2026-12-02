@@ -63,7 +63,6 @@ Développeuse **Full Stack**, **AI Engineer** et **Data Analyst** basée à Casa
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Next.js API](https://img.shields.io/badge/Next.js_API-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![REST API](https://img.shields.io/badge/REST_API-9D4EDD?style=flat-square)
 
 </td>
@@ -82,18 +81,6 @@ Développeuse **Full Stack**, **AI Engineer** et **Data Analyst** basée à Casa
 <tr>
 <td valign="top" align="center" width="33%">
 
-**💻 Développement logiciel**
-
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![POO](https://img.shields.io/badge/POO-7B2CBF?style=flat-square)
-![Conception](https://img.shields.io/badge/Conception-7B2CBF?style=flat-square)
-![Tests](https://img.shields.io/badge/Tests-2EAD33?style=flat-square&logo=testinglibrary&logoColor=white)
-![Débogage](https://img.shields.io/badge/D%C3%A9bogage-7B2CBF?style=flat-square)
-![Maintenance](https://img.shields.io/badge/Maintenance-7B2CBF?style=flat-square)
-
-</td>
-<td valign="top" align="center" width="33%">
-
 **🤖 Intelligence artificielle**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
@@ -101,7 +88,6 @@ Développeuse **Full Stack**, **AI Engineer** et **Data Analyst** basée à Casa
 ![Claude API](https://img.shields.io/badge/Claude_API-D97757?style=flat-square&logo=claude&logoColor=white)
 ![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-9D4EDD?style=flat-square)
 ![Automatisation](https://img.shields.io/badge/Automatisation-9D4EDD?style=flat-square)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
 
 </td>
 <td valign="top" align="center" width="33%">
@@ -119,17 +105,6 @@ Développeuse **Full Stack**, **AI Engineer** et **Data Analyst** basée à Casa
 </td>
 </tr>
 <tr>
-<td valign="top" align="center" width="33%">
-
-**🛒 CMS & E-commerce**
-
-![Shopify](https://img.shields.io/badge/Shopify-7AB55C?style=flat-square&logo=shopify&logoColor=white)
-![Liquid](https://img.shields.io/badge/Liquid-7AB55C?style=flat-square)
-![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white)
-![WooCommerce](https://img.shields.io/badge/WooCommerce-96588A?style=flat-square&logo=woocommerce&logoColor=white)
-![SEO](https://img.shields.io/badge/SEO-4285F4?style=flat-square&logo=google&logoColor=white)
-
-</td>
 <td valign="top" align="center" width="33%">
 
 **☁️ DevOps & Cloud**
