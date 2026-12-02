@@ -27,12 +27,12 @@
 
 ## 💫 À propos de moi
 
-Développeuse Full Stack basée à Casablanca. Je conçois des applications web modernes, scalables et sécurisées : plateformes SaaS multi-tenant, applications full-stack avec authentification, et sites responsives soignés. Curieuse, rigoureuse, et passionnée par le code propre et les architectures modernes.
+Développeuse **Full Stack**, **AI Engineer** et **Data Analyst** basée à Casablanca, diplômée en **Génie Informatique** (FST Settat). Je travaille à la croisée du développement web, de l'intelligence artificielle et de l'analyse de données : applications complètes (Laravel, React.js, MySQL), API REST sécurisées, fonctionnalités temps réel, et tableaux de bord décisionnels. Curieuse et autonome, j'utilise les données et l'IA pour automatiser les processus et créer des produits plus intelligents.
 
-- 🔭 **En ce moment :** Location Auto, SaaS multi-tenant de location de voitures (Next.js 15 + PostgreSQL)
-- 🌱 **J'apprends :** l'intégration de l'IA dans les applications web, les PWA et les tests end-to-end
-- 🎯 **Objectif :** construire des projets solides à impact réel
-- 🌍 **Langues :** Arabe (natif) • Français • Anglais
+- 💼 **Expérience :** Stagiaire Développeuse Full Stack chez **LuxPure** (Technopark, Casablanca) : CRM complet en Laravel + React (temps réel, JWT, RBAC, KPI) et site e-commerce immobilier sous Shopify
+- 🤖 **IA & Data :** intégration d'API LLM (OpenAI, Claude), prompt engineering, scikit-learn, Power BI
+- 🎯 **Objectif :** rejoindre une équipe technique en tant que développeuse Full Stack / IA / Data
+- 🌍 **Langues :** Arabe (natif) • Anglais (professionnel) • Français (intermédiaire)
 
 <br>
 
